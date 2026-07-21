@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# Rider / IntelliJ
+.idea/
+
+# Personal data — don't publish real weight logs
+Registro_Peso.xlsx
+
+# Debug symbols
+*.pdb
