@@ -191,6 +191,7 @@
                         <RadioButton Content="Inicio" Tag="🏠" IsChecked="True" Style="{StaticResource NavBtn}" Checked="NavBtn_Checked"/>
                         <RadioButton Content="Entrenamiento" Tag="🏋️" Style="{StaticResource NavBtn}" Checked="NavBtn_Checked"/>
                         <RadioButton Content="Control de Peso" Tag="⚖️" Style="{StaticResource NavBtn}" Checked="NavBtn_Checked"/>
+                        <RadioButton Content="Nutrición" Tag="🍎" Style="{StaticResource NavBtn}" Checked="NavBtn_Checked"/>
                         <RadioButton Content="Historial" Tag="📅" Style="{StaticResource NavBtn}" Checked="NavBtn_Checked"/>
                     </StackPanel>
 
@@ -284,6 +285,7 @@
                                     <ColumnDefinition Width="*"/>
                                     <ColumnDefinition Width="*"/>
                                     <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="*"/>
                                 </Grid.ColumnDefinitions>
                                 
                                 <!-- Mon, Tue, Wed, Thu, Fri, Sat/Sun cards will be populated dynamically -->
@@ -342,6 +344,7 @@
                                     </Border>
                                     <TextBlock x:Name="PlayerExerciseName" Text="Flexiones de Brazos (Push-ups)" Foreground="White" FontSize="22" FontWeight="ExtraBold" HorizontalAlignment="Center" Margin="0,8,0,4" TextAlignment="Center"/>
                                     <TextBlock x:Name="PlayerExerciseFocus" Text="Enfoque: Pecho, tríceps y hombro anterior" Foreground="#8E93B3" FontSize="12" HorizontalAlignment="Center" TextAlignment="Center"/>
+                                    <Button Click="BtnShowTechnique_Click" Content="ℹ️ Ver Guía de Técnica" Style="{StaticResource ModernBtn}" Margin="0,6,0,0" Padding="12,4" FontSize="11" HorizontalAlignment="Center"/>
                                 </StackPanel>
 
                                 <!-- Big Circle Progress & Digital Timer -->
@@ -519,7 +522,157 @@
                     </Grid>
                 </TabItem>
 
-                <!-- TAB 4: HISTORIAL (CALENDARIO MENSUAL) -->
+                <!-- TAB 4: NUTRICIÓN & EXCEL -->
+                <TabItem>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Input form row -->
+                        <Border Grid.Row="0" Background="#15112B" BorderBrush="#302758" BorderThickness="1" CornerRadius="10" Padding="20" Margin="0,0,0,15">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="130"/>
+                                    <ColumnDefinition Width="110"/>
+                                    <ColumnDefinition Width="130"/>
+                                    <ColumnDefinition Width="110"/>
+                                    <ColumnDefinition Width="180"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Input calories -->
+                                <StackPanel Grid.Column="0" Margin="0,0,15,0">
+                                    <TextBlock Text="Calorías (kcal):" Foreground="#8E93B3" FontSize="11" FontWeight="Bold" Margin="0,0,0,6"/>
+                                    <TextBox x:Name="InputCaloriesVal" Text="" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                                </StackPanel>
+
+                                <!-- Input protein -->
+                                <StackPanel Grid.Column="1" Margin="0,0,15,0">
+                                    <TextBlock Text="Proteína (g):" Foreground="#8E93B3" FontSize="11" FontWeight="Bold" Margin="0,0,0,6"/>
+                                    <TextBox x:Name="InputProteinVal" Text="" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                                </StackPanel>
+
+                                <!-- Input carbs -->
+                                <StackPanel Grid.Column="2" Margin="0,0,15,0">
+                                    <TextBlock Text="Carbohidratos (g):" Foreground="#8E93B3" FontSize="11" FontWeight="Bold" Margin="0,0,0,6"/>
+                                    <TextBox x:Name="InputCarbsVal" Text="" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                                </StackPanel>
+
+                                <!-- Input fat -->
+                                <StackPanel Grid.Column="3" Margin="0,0,15,0">
+                                    <TextBlock Text="Grasas (g):" Foreground="#8E93B3" FontSize="11" FontWeight="Bold" Margin="0,0,0,6"/>
+                                    <TextBox x:Name="InputFatVal" Text="" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                                </StackPanel>
+
+                                <!-- Input notes -->
+                                <StackPanel Grid.Column="4" Margin="0,0,15,0">
+                                    <TextBlock Text="Nota / Comentario:" Foreground="#8E93B3" FontSize="11" FontWeight="Bold" Margin="0,0,0,6"/>
+                                    <TextBox x:Name="InputNutritionNote" Text="" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                                </StackPanel>
+
+                                <!-- Spacing -->
+                                <Grid Grid.Column="5"/>
+
+                                <!-- Button -->
+                                <Button Grid.Column="6" Click="BtnRegisterNutrition_Click" Content="Registrar día 🍎" Style="{StaticResource PrimaryBtn}" VerticalAlignment="Bottom" Padding="20,10"/>
+                            </Grid>
+                        </Border>
+
+                        <!-- Table and graph grid splits -->
+                        <Grid Grid.Row="1">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="380"/>
+                            </Grid.ColumnDefinitions>
+
+                            <!-- Calorie history line chart (custom canvas) -->
+                            <Border Grid.Column="0" Background="#15112B" BorderBrush="#302758" BorderThickness="1" CornerRadius="10" Padding="20" Margin="0,0,15,0">
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="*"/>
+                                    </Grid.RowDefinitions>
+                                    <TextBlock Grid.Row="0" Text="Gráfico de Evolución de Calorías (Neón)" Foreground="White" FontSize="13" FontWeight="Bold" Margin="0,0,0,15"/>
+
+                                    <!-- Custom canvas drawing line -->
+                                    <Canvas Grid.Row="1" x:Name="NutritionChartCanvas" Background="Transparent" SizeChanged="NutritionChartCanvas_SizeChanged"/>
+                                </Grid>
+                            </Border>
+
+                            <!-- Data History Grid list -->
+                            <Border Grid.Column="1" Background="#15112B" BorderBrush="#302758" BorderThickness="1" CornerRadius="10" Padding="15">
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="*"/>
+                                    </Grid.RowDefinitions>
+                                    <TextBlock Grid.Row="0" Text="Historial Registrado en Excel" Foreground="White" FontSize="13" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                                    <!-- Custom ListView for history with dark theme styling -->
+                                    <ListView Grid.Row="1" x:Name="NutritionHistoryListView" Background="Transparent" BorderThickness="0" Foreground="White">
+                                        <ListView.View>
+                                            <GridView>
+                                                <GridView.ColumnHeaderContainerStyle>
+                                                    <Style TargetType="GridViewColumnHeader">
+                                                        <Setter Property="Background" Value="#1C163A"/>
+                                                        <Setter Property="Foreground" Value="#8E93B3"/>
+                                                        <Setter Property="BorderBrush" Value="#302758"/>
+                                                        <Setter Property="BorderThickness" Value="0,0,0,1"/>
+                                                        <Setter Property="Padding" Value="10,6"/>
+                                                        <Setter Property="FontWeight" Value="Bold"/>
+                                                        <Setter Property="FontSize" Value="11"/>
+                                                    </Style>
+                                                </GridView.ColumnHeaderContainerStyle>
+
+                                                <GridViewColumn Header="Fecha" DisplayMemberBinding="{Binding DateString}" Width="105"/>
+                                                <GridViewColumn Header="Kcal" DisplayMemberBinding="{Binding Calories}" Width="60"/>
+                                                <GridViewColumn Header="Prot" DisplayMemberBinding="{Binding Protein}" Width="55"/>
+                                                <GridViewColumn Header="Carb" DisplayMemberBinding="{Binding Carbs}" Width="55"/>
+                                                <GridViewColumn Header="Gras" DisplayMemberBinding="{Binding Fat}" Width="55"/>
+                                            </GridView>
+                                        </ListView.View>
+                                        <ListView.ItemContainerStyle>
+                                            <Style TargetType="ListViewItem">
+                                                <Setter Property="Background" Value="Transparent"/>
+                                                <Setter Property="BorderBrush" Value="#1C163A"/>
+                                                <Setter Property="BorderThickness" Value="0,0,0,1"/>
+                                                <Setter Property="Padding" Value="10,8"/>
+                                                <Setter Property="Foreground" Value="White"/>
+                                                <Setter Property="Height" Value="36"/>
+                                                <Setter Property="Template">
+                                                    <Setter.Value>
+                                                        <ControlTemplate TargetType="ListViewItem">
+                                                            <Border Background="{TemplateBinding Background}"
+                                                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                                                    Padding="{TemplateBinding Padding}">
+                                                                <GridViewRowPresenter VerticalAlignment="Center"/>
+                                                            </Border>
+                                                            <ControlTemplate.Triggers>
+                                                                <Trigger Property="IsMouseOver" Value="True">
+                                                                    <Setter Property="Background" Value="#1C163A"/>
+                                                                </Trigger>
+                                                                <Trigger Property="IsSelected" Value="True">
+                                                                    <Setter Property="Background" Value="#251F45"/>
+                                                                    <Setter Property="Foreground" Value="#00F0FF"/>
+                                                                </Trigger>
+                                                            </ControlTemplate.Triggers>
+                                                        </ControlTemplate>
+                                                    </Setter.Value>
+                                                </Setter>
+                                            </Style>
+                                        </ListView.ItemContainerStyle>
+                                    </ListView>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Grid>
+                </TabItem>
+
+                <!-- TAB 5: HISTORIAL (CALENDARIO MENSUAL) -->
                 <TabItem>
                     <Grid>
                         <Grid.RowDefinitions>
@@ -571,6 +724,64 @@
                     </Grid>
                 </TabItem>
             </TabControl>
+
+            <!-- TECHNIQUE MODAL OVERLAY -->
+            <Grid x:Name="TechniqueModal" Grid.Row="0" Grid.RowSpan="2" Grid.Column="0" Grid.ColumnSpan="2" 
+                  Background="#CC0B0813" Visibility="Collapsed">
+                <Border Width="520" MaxHeight="520" Background="#15112B" BorderBrush="#00F0FF" BorderThickness="1.5" CornerRadius="12" Padding="25" VerticalAlignment="Center" HorizontalAlignment="Center">
+                    <Border.Effect>
+                        <DropShadowEffect Color="#00F0FF" BlurRadius="20" ShadowDepth="0" Opacity="0.4"/>
+                    </Border.Effect>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Modal Header -->
+                        <Grid Grid.Row="0" Margin="0,0,0,15">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="📖 " FontSize="18" VerticalAlignment="Center"/>
+                                <TextBlock x:Name="ModalExeName" Text="Flexiones de Brazos (Push-ups)" Foreground="White" FontSize="16" FontWeight="ExtraBold" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <Button Click="BtnCloseTechnique_Click" Content="❌" Width="30" Height="30" Background="Transparent" Foreground="#8E93B3" BorderThickness="0" Cursor="Hand" HorizontalAlignment="Right"/>
+                        </Grid>
+
+                        <!-- Modal Scrollable Content -->
+                        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                            <StackPanel>
+                                <!-- Target Muscles -->
+                                <Border Background="#1C163A" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+                                    <StackPanel>
+                                        <TextBlock Text="🎯 Músculos Involucrados:" Foreground="#00F0FF" FontSize="12" FontWeight="Bold" Margin="0,0,0,4"/>
+                                        <TextBlock x:Name="ModalTargetMuscles" Text="Pecho, Tríceps, Deltoides Anterior y Core" Foreground="White" FontSize="12" TextWrapping="Wrap"/>
+                                    </StackPanel>
+                                </Border>
+
+                                <!-- Step by Step -->
+                                <Border Background="#1C163A" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+                                    <StackPanel>
+                                        <TextBlock Text="📋 Paso a Paso:" Foreground="#BD00FF" FontSize="12" FontWeight="Bold" Margin="0,0,0,4"/>
+                                        <TextBlock x:Name="ModalStepByStep" Text="1. Manos al ancho de hombros..." Foreground="White" FontSize="12" TextWrapping="Wrap"/>
+                                    </StackPanel>
+                                </Border>
+
+                                <!-- Common Mistakes -->
+                                <Border Background="#1C163A" CornerRadius="8" Padding="12" Margin="0,0,0,10">
+                                    <StackPanel>
+                                        <TextBlock Text="⚠️ Errores Comunes a Evitar:" Foreground="#FFB800" FontSize="12" FontWeight="Bold" Margin="0,0,0,4"/>
+                                        <TextBlock x:Name="ModalCommonMistakes" Text="❌ Dejar caer la cadera..." Foreground="White" FontSize="12" TextWrapping="Wrap"/>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                        </ScrollViewer>
+
+                        <!-- Modal Close Button -->
+                        <Button Grid.Row="2" Click="BtnCloseTechnique_Click" Content="Entendido / Cerrar" Style="{StaticResource PrimaryBtn}" Margin="0,15,0,0" HorizontalAlignment="Center" Padding="25,8"/>
+                    </Grid>
+                </Border>
+            </Grid>
         </Grid>
     </Border>
 </Window>

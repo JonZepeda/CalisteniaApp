@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A Windows desktop app (WPF, .NET 9) that turns the personal training plan in `Plan_Entrenamiento_Calistenia.md` into an interactive tracker: a guided workout player with timers, a body-weight log backed by an Excel file, and a monthly history calendar. It's a single-window, single-user app — no backend, no database beyond the local `.xlsx`.
+A Windows desktop app (WPF, .NET 9) that turns the personal training plan in `Plan_Entrenamiento_Calistenia.md` into an interactive tracker: a guided workout player with timers, a body-weight log and a daily nutrition log both backed by the same Excel file, and a monthly history calendar. It's a single-window, single-user app — no backend, no database beyond the local `.xlsx`.
 
 ## Commands
 
@@ -29,13 +29,14 @@ Before republishing, make sure no running instance still has the old `.exe` lock
 
 ## Architecture
 
-Everything lives in two files: `MainWindow.xaml` (UI layout) and `MainWindow.xaml.cs` (all logic, ~1500 lines, organized with `#region` blocks). There is no MVVM, no separate view models, no DI — event handlers in the code-behind directly manipulate UI elements by name (`x:Name`) and mutate a handful of instance fields. Keep new work consistent with this style rather than introducing a different architecture for just one feature.
+Everything lives in two files: `MainWindow.xaml` (UI layout) and `MainWindow.xaml.cs` (all logic, ~2000 lines, organized with `#region` blocks). There is no MVVM, no separate view models, no DI — event handlers in the code-behind directly manipulate UI elements by name (`x:Name`) and mutate a handful of instance fields. Keep new work consistent with this style rather than introducing a different architecture for just one feature.
 
 The `TabControl` (`MainTabs`) drives navigation; its `TabItem` headers are hidden and instead the sidebar `RadioButton`s (`NavBtn_Checked` in `#region Navigation`) switch `MainTabs.SelectedIndex`. Tabs, in order:
 0. **Inicio** — dashboard: today's suggested routine, stats cards, current-week calendar strip (`PopulateWeeklyCalendar`).
 1. **Entrenamiento** — the workout player (`#region Workout Session Player`): a `DispatcherTimer`-driven state machine (`_isResting`, `_isRoundRest`, `_currentExerciseIndex`, `_currentRound`) that steps through exercises and rest periods, updating a circular progress ring and a per-exercise guide image.
 2. **Control de Peso** — weight log form + a hand-drawn `Canvas` line chart (`DrawWeightChart`, no charting library) + Excel-backed history list.
-3. **Historial** — monthly calendar view (`#region Monthly History Calendar`) built by hand each render (`PopulateMonthlyCalendar` clears and repopulates a `UniformGrid`), plus a manual "mark today done" button for workouts done outside the guided player.
+3. **Nutrición** — daily nutrition log (calories, protein, carbs, fat, note) following the exact same pattern as Control de Peso: its own hand-drawn `Canvas` chart (`DrawNutritionChart`, calories only) and its own Excel-backed history list. No food database, no per-meal breakdown, no calculated targets — just one manual daily-totals entry, by design.
+4. **Historial** — monthly calendar view (`#region Monthly History Calendar`) built by hand each render (`PopulateMonthlyCalendar` clears and repopulates a `UniformGrid`), plus a manual "mark today done" button for workouts done outside the guided player.
 
 ### Routine data flow
 
@@ -45,7 +46,7 @@ Which routine runs on which day is hardcoded in two places that must stay in syn
 
 ### Excel persistence
 
-`ClosedXML` reads/writes `Registro_Peso.xlsx` directly next to the `.exe` (`#region Excel Database Integration`) — no ORM, no schema migration. Two worksheets: `HistorialPeso` (date, weight, note) and `HistorialEntrenamiento` (date, routine type), created on first write if absent. Every save re-reads the whole file (`LoadHistoryFromExcel`) rather than tracking state incrementally — if you add a new persisted field, follow that same read-everything-on-save pattern. The workbook file must not be open in Excel when the app writes, or the save throws (surfaced to the user via `MessageBox`).
+`ClosedXML` reads/writes `Registro_Peso.xlsx` directly next to the `.exe` (`#region Excel Database Integration`) — no ORM, no schema migration. Three worksheets: `HistorialPeso` (date, weight, note), `HistorialEntrenamiento` (date, routine type), and `HistorialNutricion` (date, calories, protein, carbs, fat, note), each created on first write if absent. Every save re-reads the whole file (`LoadHistoryFromExcel`) rather than tracking state incrementally — if you add a new persisted field, follow that same read-everything-on-save pattern (see `SaveWeightToExcel`/`SaveNutritionToExcel` for the template: ensure worksheet, append row, `SaveAs`, then reload + redraw). The workbook file must not be open in Excel when the app writes, or the save throws (surfaced to the user via `MessageBox`).
 
 Streak (`CalculateStreak`) and the weekly/monthly calendars all derive their "did I work out that day" signal from distinct dates in `WorkoutHistoryList`, not from a separate flag — a day counts as done purely because *some* row in `HistorialEntrenamiento` has that date.
 

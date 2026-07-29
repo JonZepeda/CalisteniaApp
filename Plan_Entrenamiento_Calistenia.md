@@ -1,77 +1,170 @@
-# Plan Maestro de Entrenamiento: Calistenia & Running 🏃‍♂️🏋️‍♂️
+# Plan Maestro de Entrenamiento: Calistenia en Casa & Running Opcional 🏋️‍♂️🏃‍♂️
 
-Este plan está diseñado para optimizar tu fuerza funcional, control muscular y resistencia cardiovascular utilizando exclusivamente el peso corporal. Estructurado para realizarse a las **6:00 AM**, sin necesidad de equipo, muebles ni accesorios.
+Este plan está diseñado para optimizar tu fuerza funcional, masa muscular y resistencia cardiovascular exclusivamente con el peso corporal. Está optimizado para realizarse cómodamente en tu **cuarto** (mañana o tarde), sin necesidad de equipo.
 
 ---
 
 ## 🗓️ Calendario Semanal Activo
 
-| Lunes | Martes | Miércoles | Jueves | Viernes | Sábado / Domingo |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Calistenia** (Fuerza) | **Running** (Cardio) | **Calistenia** (Fuerza) | **Running** (Cardio) | **Flexibilidad** (Suelo) | **Descanso Total** |
+| Lunes | Martes | Miércoles | Jueves | Viernes | Sábado | Domingo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Calistenia (Torso & Core)** | **Calistenia (Piernas & Glúteos)** | **Calistenia (Torso & Control)** | **Calistenia (Piernas & Full Body)** | **Flexibilidad (Suelo)** | **Descanso Total** | **Running Opcional / Descanso** |
 
 ---
 
-## 🏋️‍♂️ Lunes y Miércoles: Calistenia (Fuerza Pura)
-*Tiempo estimado: 30-35 minutos.*
+## 🏋️‍♂️ Lunes: Calistenia (Torso & Core - Enfoque Empuje)
+*Tiempo estimado: 30-35 minutos en tu cuarto.*
 
 ### Fase 1: Movilidad Dinámica (5 min)
-*Movimientos fluidos para lubricar articulaciones y elevar la temperatura corporal sin mantener posiciones estáticas.*
-1. **Círculos de Muñecas y Hombros:** 30 segundos (esencial para proteger los apoyos en el suelo).
+1. **Círculos de Muñecas y Hombros:** 30 segundos.
 2. **Rotación de Torso al Pie Opuesto (Windmills):** 10 repeticiones por lado.
-3. **Balanceo de Piernas Libres:** 10 oscilaciones fluidas por pierna (adelante/atrás).
+3. **Balanceo de Brazos en Cruz:** 10 oscilaciones.
 
 ### Fase 2: Circuito Principal (20-25 min)
-*Realiza los ejercicios de forma consecutiva con **30-45 segundos** de descanso entre cada uno. Al completar los 5 ejercicios, descansa **2 minutos**. Realiza entre **3 y 4 vueltas en total**.*
+*Realiza los 5 ejercicios consecutivamente con **30-45 segundos** de descanso entre cada uno. Al completar los 5 ejercicios, descansa **2 minutos**. Realiza entre **3 y 4 vueltas en total**.*
 
 1. **Flexiones de Brazos (Push-ups)**
    - **Enfoque:** Pecho, tríceps y hombro anterior.
    - **Volumen:** 8 a 12 repeticiones.
-   - **Técnica:** Cuerpo alineado desde la cabeza a los talones, abdomen apretado. Baja rozando el suelo y empuja de forma explosiva. *Si fallas, apoya las rodillas para completar la serie.*
-2. **Sentadillas Profundas (Squats)**
-   - **Enfoque:** Cuádriceps, glúteos y core.
-   - **Volumen:** 15 a 20 repeticiones.
-   - **Técnica:** Pies al ancho de los hombros. Baja la cadera rompiendo el paralelo (por debajo de las rodillas), manteniendo los talones perfectamente plantados y el torso erguido.
-3. **Caminata de Oso a Plancha Baja**
+   - **Técnica:** Cuerpo alineado desde la cabeza a los talones, abdomen tenso. Baja rozando el suelo y empuja de forma explosiva. *Si fallas, apoya las rodillas.*
+2. **Caminata de Oso a Plancha Baja**
    - **Enfoque:** Hombros, estabilidad escapular y core completo.
    - **Volumen:** 45 segundos continuos.
-   - **Técnica:** En cuadrupedia con rodillas suspendidas a ras de suelo, avanza dos pasos, transiciona apoyando antebrazos en plancha baja, sostén 2 segundos, regresa a las manos y retrocede.
-4. **Zancadas Alternas hacia Atrás (Reverse Lunges)**
-   - **Enfoque:** Piernas, glúteos y estabilidad de la rodilla.
-   - **Volumen:** 10 repeticiones por pierna (20 totales).
-   - **Técnica:** Da un paso firme hacia atrás bajando la rodilla posterior casi a tocar el suelo. Evita balanceos laterales en la rodilla delantera.
-5. **Escaladores de Montaña Controlados (Mountain Climbers)**
-   - **Enfoque:** Transmisión de fuerza, core y resistencia.
+   - **Técnica:** En cuadrupedia con rodillas suspendidas a ras de suelo, avanza dos pasos, pasa a antebrazos en plancha baja, sostén 2s, regresa a manos y retrocede.
+3. **Flexiones Declinadas o Diamante**
+   - **Enfoque:** Pecho superior y tríceps.
+   - **Volumen:** 6 a 10 repeticiones.
+   - **Técnica:** Mantén los codos cerrados pegados al cuerpo y controla el descenso.
+4. **Escaladores de Montaña Controlados (Mountain Climbers)**
+   - **Enfoque:** Core, hombros y cardio.
    - **Volumen:** 40 segundos continuos.
-   - **Técnica:** Posición de flexión alta. Lleva las rodillas al pecho alternadamente de forma fluida pero controlada, manteniendo la cadera baja y el abdomen tenso.
+   - **Técnica:** Posición de flexión alta. Lleva rodillas al pecho alternadamente con control y ritmo fluido.
+5. **Plancha Abdominal Isométrica (Plank)**
+   - **Enfoque:** Core profundo y estabilidad lumbar.
+   - **Volumen:** 45 segundos continuos.
+   - **Técnica:** Apoya antebrazos, aprieta glúteos y abdomen como si fueras a recibir un golpe.
 
 ### Fase 3: Vuelta a la Calma (3 min)
-- Camina despacio por el espacio y realiza respiraciones profundas diafragmáticas hasta estabilizar tus pulsaciones.
+- Camina suavemente por el cuarto y realiza respiraciones profundas diafragmáticas.
 
 ---
 
-## 🏃‍♂️ Martes y Jueves: Running (Resistencia)
-*Tiempo estimado: 25-35 minutos.*
+## 🏋️‍♂️ Martes: Calistenia (Piernas & Glúteos - Enfoque Inferior)
+*Tiempo estimado: 30-35 minutos en tu cuarto.*
 
-1. **Calentamiento (3-5 min):** Caminata a paso ágil acompañada de rotaciones ligeras de tobillos y rodillas.
-2. **Carrera Continua (20-30 min):** Ritmo aeróbico cómodo y constante (ritmo conversacional, donde experimentes esfuerzo pero puedas hablar sin ahogarte).
-3. **Enfriamiento (3 min):** Caminata lenta y progresiva para reajustar el flujo sanguíneo y el ritmo cardíaco.
+### Fase 1: Movilidad Dinámica (5 min)
+1. **Círculos de Cadera y Tobillos:** 30 segundos.
+2. **Balanceo de Piernas Libres:** 10 oscilaciones fluidas por pierna (adelante/atrás).
+3. **Sentadillas de Calentamiento Suaves:** 10 repeticiones.
+
+### Fase 2: Circuito Principal (20-25 min)
+*3 a 4 vueltas en total, con **30-45 segundos** entre ejercicios y **2 minutos** entre rondas.*
+
+1. **Sentadillas Profundas (Squats)**
+   - **Enfoque:** Cuádriceps, glúteos y core.
+   - **Volumen:** 15 a 20 repeticiones.
+   - **Técnica:** Pies al ancho de hombros. Baja rompiendo el paralelo (rodillas a 90° o más), talones perfectamente plantados y torso erguido.
+2. **Zancadas Alternas hacia Atrás (Reverse Lunges)**
+   - **Enfoque:** Piernas, glúteos y estabilidad de rodilla.
+   - **Volumen:** 10 repeticiones por pierna (20 totales).
+   - **Técnica:** Paso firme hacia atrás bajando la rodilla posterior casi a tocar el suelo. Torso erguido.
+3. **Puente de Glúteo Isométrico (Glute Bridge Hold)**
+   - **Enfoque:** Cadena posterior, glúteos e isquiotibiales.
+   - **Volumen:** 45 segundos continuos.
+   - **Técnica:** Tumbado boca arriba, flexiona rodillas y eleva la cadera apretando glúteos arriba sin arquear la espalda baja.
+4. **Sentadilla Isométrica en Pared (Wall Sit)**
+   - **Enfoque:** Resistencia en cuádriceps.
+   - **Volumen:** 40 segundos continuos.
+   - **Técnica:** Apoya la espalda plana contra la pared con rodillas en 90°. Sostén la posición firmemente.
+5. **Escaladores de Montaña Controlados (Mountain Climbers)**
+   - **Enfoque:** Transferencia de fuerza e impulsión de piernas.
+   - **Volumen:** 40 segundos continuos.
+
+### Fase 3: Vuelta a la Calma (3 min)
+- Camina lento y estabiliza tu respiración.
+
+---
+
+## 🏋️‍♂️ Miércoles: Calistenia (Torso & Control Excéntrico)
+*Tiempo estimado: 30-35 minutos en tu cuarto.*
+
+### Fase 1: Movilidad Dinámica (5 min)
+1. **Círculos de Muñecas y Hombros:** 30 segundos.
+2. **Windmills:** 10 repeticiones por lado.
+
+### Fase 2: Circuito Principal (20-25 min)
+*3 a 4 vueltas en total.*
+
+1. **Flexiones Excéntricas Lentas**
+   - **Enfoque:** Fuerza y control de pecho y tríceps.
+   - **Volumen:** 6 a 10 repeticiones.
+   - **Técnica:** Tarda **3 segundos completos** en bajar hasta el suelo y sube de forma explosiva en 1 segundo.
+2. **Caminata de Oso a Plancha Baja**
+   - **Enfoque:** Hombros y core completo.
+   - **Volumen:** 45 segundos continuos.
+3. **Toques de Hombro en Plancha (Shoulder Taps)**
+   - **Enfoque:** Estabilidad anti-rotacional de core y hombros.
+   - **Volumen:** 40 segundos continuos.
+   - **Técnica:** En posición de flexión alta, toca tu hombro opuesto con la mano alternadamente sin balancear la cadera.
+4. **Flexiones de Brazos (Push-ups)**
+   - **Enfoque:** Pecho y hombro anterior.
+   - **Volumen:** 8 a 12 repeticiones.
+5. **Escaladores de Montaña Controlados**
+   - **Enfoque:** Core y ritmo.
+   - **Volumen:** 40 segundos continuos.
+
+### Fase 3: Vuelta a la Calma (3 min)
+
+---
+
+## 🏋️‍♂️ Jueves: Calistenia (Piernas & Circuito Metabólico Full Body)
+*Tiempo estimado: 30-35 minutos en tu cuarto.*
+
+### Fase 1: Movilidad Dinámica (5 min)
+
+### Fase 2: Circuito Principal (20-25 min)
+*3 a 4 vueltas en total.*
+
+1. **Sentadillas Profundas (Squats)**
+   - **Enfoque:** Potencia de piernas.
+   - **Volumen:** 15 a 20 repeticiones.
+2. **Zancadas Alternas hacia Atrás (Reverse Lunges)**
+   - **Enfoque:** Piernas y glúteos.
+   - **Volumen:** 10 repeticiones por pierna.
+3. **Flexiones de Brazos (Push-ups)**
+   - **Enfoque:** Torso y pecho.
+   - **Volumen:** 8 a 12 repeticiones.
+4. **Caminata de Oso a Plancha Baja**
+   - **Enfoque:** Hombros y core.
+   - **Volumen:** 45 segundos continuos.
+5. **Escaladores de Montaña Controlados (Mountain Climbers)**
+   - **Enfoque:** Resistencia metabólica.
+   - **Volumen:** 40 segundos continuos.
+
+### Fase 3: Vuelta a la Calma (3 min)
 
 ---
 
 ## 🧘‍♂️ Viernes: Flexibilidad y Descanso Activo (Suelo)
-*Tiempo estimado: 15-20 minutos.*
+*Tiempo estimado: 15-20 minutos en tu cuarto.*
 
-*Sesión enfocada en liberar la tensión acumulada en las articulaciones y optimizar la recuperación. Mantén cada postura de forma estática entre **30 y 45 segundos**, priorizando exhalaciones largas por la nariz.*
+*Mantén cada postura estática entre **30 y 45 segundos**, respirando suavemente por la nariz.*
 
-1. **Postura del Niño Extendida (Child's Pose):** Arrodillado en el suelo, siéntate sobre tus talones y proyecta los brazos hacia el frente relajando el pecho hacia el suelo para estirar hombros y espalda.
-2. **Estiramiento de Pecho Boca Abajo:** Acostado boca abajo con brazos extendidos en cruz, gira el torso suavemente hacia un lado despegando el hombro opuesto para abrir la cadena pectoral. Cambia de lado.
-3. **El Zancudo Bajo (Crescent Lunge en Suelo):** Zancada profunda apoyando la rodilla trasera en el piso. Empuja la cadera hacia adelante y abajo para estirar el psoas (flexor de la cadera).
-4. **Estiramiento de Glúteos Sentado:** Sentado con piernas extendidas, cruza la pierna derecha flexionada sobre la izquierda y abraza con fuerza la rodilla contra tu pecho mientras rotas levemente el torso. Cambia de lado.
-5. **Pinza Sentado (Isquiotibiales):** Piernas estiradas al frente, flexiona el torso desde la cadera buscando tocar las puntas de los pies o espinillas, relajando por completo la cabeza.
+1. **Postura del Niño Extendida (Child's Pose):** Estiramiento de hombros y espalda baja.
+2. **Estiramiento de Pecho Boca Abajo:** Apertura de cadena pectoral.
+3. **El Zancudo Bajo (Crescent Lunge en Suelo):** Estiramiento del psoas e ingle.
+4. **Estiramiento de Glúteos Sentado:** Liberación de tensión en glúteos y piramidal.
+5. **Pinza Sentado (Isquiotibiales):** Flexión de torso buscando tocar puntas de pies.
 
 ---
 
-## ⚡ Reglas de Progreso de Peso Corporal
-- **Tensión Excéntrica:** Para aumentar la dificultad sin peso extra, ralentiza la bajada de las flexiones o sentadillas (cuenta 3 segundos bajando) y sube de forma rápida y explosiva.
-- **Conexión Mente-Músculo:** Concéntrate en apretar activamente el abdomen en cada movimiento. En calistenia, el core es el encargado de estabilizar toda tu estructura.
+## 🛌 Sábado: Descanso Total Obligatorio
+- **Instrucción:** Día de descanso y recuperación completa sin ejercicio intenso. Permite que tus músculos reparen fibras y se fortalezcan.
+
+---
+
+## 🏃‍♂️ Domingo: Running Opcional / Descanso Libre
+*Tiempo estimado: 20-30 minutos al aire libre (si deseas salir).*
+
+- **Opción A (Salir a correr):** 3 min calentamiento caminando + 20-30 min carrera a ritmo aeróbico cómodo (ritmo conversacional) + 3 min enfriamiento.
+- **Opción B (Descanso libre):** Si prefieres quedarte descansando o dar un paseo tranquilo, ¡disfrútalo sin culpa!
