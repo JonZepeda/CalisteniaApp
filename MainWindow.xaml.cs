@@ -129,17 +129,23 @@ namespace CalisteniaApp
         #region Routine Markdown Parser
         private void LoadRoutineFromMarkdown()
         {
-            string filePath = "Plan_Entrenamiento_Calistenia.md";
-            if (!File.Exists(filePath))
+            string filePath = System.IO.Path.Combine(AppContext.BaseDirectory, "Plan_Entrenamiento_Calistenia.md");
+            string statusSuffix;
+            string[] lines;
+
+            if (File.Exists(filePath))
             {
-                LoadFallbackRoutine();
-                RoutineStatusText.Text = "Markdown no encontrado (Usando default)";
-                return;
+                lines = File.ReadAllLines(filePath);
+                statusSuffix = "Plan_Entrenamiento_Calistenia.md";
+            }
+            else
+            {
+                lines = ReadEmbeddedRoutineMarkdown();
+                statusSuffix = "Plan_Entrenamiento_Calistenia.md (incrustado)";
             }
 
             try
             {
-                string[] lines = File.ReadAllLines(filePath);
                 string currentRoutine = "";
                 string currentPhase = "";
                 Exercise? currentExercise = null;
@@ -318,13 +324,30 @@ namespace CalisteniaApp
                     _calisteniaExercises.Add(currentExercise);
                 }
 
-                RoutineStatusText.Text = "Plan_Entrenamiento_Calistenia.md";
+                RoutineStatusText.Text = statusSuffix;
             }
             catch
             {
                 LoadFallbackRoutine();
                 RoutineStatusText.Text = "Error al parsear Markdown (Usando default)";
             }
+        }
+
+        private string[] ReadEmbeddedRoutineMarkdown()
+        {
+            var assembly = System.Reflection.Assembly.GetExecutingAssembly();
+            string resourceName = assembly.GetManifestResourceNames()
+                .First(n => n.EndsWith("Plan_Entrenamiento_Calistenia.md"));
+
+            using var stream = assembly.GetManifestResourceStream(resourceName)!;
+            using var reader = new StreamReader(stream);
+            var lines = new List<string>();
+            string? line;
+            while ((line = reader.ReadLine()) != null)
+            {
+                lines.Add(line);
+            }
+            return lines.ToArray();
         }
 
         private string CleanMarkdownText(string text)

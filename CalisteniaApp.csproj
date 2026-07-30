@@ -18,6 +18,7 @@
   <ItemGroup>
     <Resource Include="logo.jpg" />
     <Resource Include="images\*.jpg" />
+    <EmbeddedResource Include="Plan_Entrenamiento_Calistenia.md" />
   </ItemGroup>
 
 </Project>
